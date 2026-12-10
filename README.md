@@ -68,7 +68,7 @@ pm2 --version
 ```
 ### 4. Clone the Repository
 ```bash
-git clone https://github.com/mahadihassanrazib/full-stack-crud-project-with-react-node-mysql.git
+git clone https://github.com/Pratiksha676/Full-Stack-CRUD-Project
 
 # Navigate to the project directory:
 cd full-stack-crud-project-with-react-node-mysql
@@ -326,7 +326,7 @@ docker-compose down -v
 For example, if you want to update the name or email for the user with id = 1, use this:
 
  UPDATE users
- SET name = 'Amir H.', email = 'amir.h@example.com'
+ SET name = 'Pratiksha. k.', email = 'priya.k@example.com'
  WHERE id = 1;
 
 
@@ -349,6 +349,4 @@ MIT License – see `LICENSE` for details.
 ### Let me know if you'd like a version of this README with commands for setting up Nginx, domain SSL, or Docker support.
 
 ## Happy Coding! 🎉
-### Original Author: [Mahadi Hassan Razib]
-### Reviewed & RDS part updated by: [Amir Hossain]
-#### Project Credit: [`Mushfiqur Rahman`] (https://github.com/nia3zzz)
+Developed, customized and Maintained by: Pratiksha Kathayat
